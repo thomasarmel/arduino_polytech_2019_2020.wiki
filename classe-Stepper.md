@@ -24,7 +24,7 @@ _namespace pancar_
 
 * **void move(unsigned long long nbSteps)**
 
-        Faire tourner le moteur de _nbSteps_ pas. 200 pas = tour complet.
+        Faire tourner le moteur de nbSteps pas. 200 pas = tour complet.
 
 * **void moveOneStep()**
 
