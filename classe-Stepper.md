@@ -1,6 +1,7 @@
 # Classe Stepper
 
 _#include <pancarstepper.h>_
+
 _namespace pancar_
 
 * **Stepper()**
