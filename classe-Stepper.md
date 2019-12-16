@@ -49,3 +49,34 @@ _namespace pancar_
 * **bool getStateLastStep()**
 
         Renvoie le dernier état du moteur pas à pas. Utile avec moveOneStep()
+
+
+***
+
+Exemple:
+
+`#include <pancarstepper.h>`
+
+`pancar::Stepper stepper1(2, 3);`
+
+`bool direction(true);`
+
+`void setup() {`
+
+  `stepper1.setDirection(direction);`
+
+  `stepper1.setSpeedDelayMicroseconds(500); // default`
+
+`}`
+
+`void loop() {`
+
+  `stepper1.move(200);`
+
+  `delay(500);`
+
+  `direction=!direction;`
+
+  `stepper1.setDirection(direction);`
+
+`}`
