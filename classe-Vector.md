@@ -29,7 +29,7 @@ namespace pancar
 
         Surcharge de l'opérateur [], équivalent à get()
 
-* **void operator+=(Vector<T> v)**
+* **void operator+=(Vector\<T\> v)**
 
         Surcharge de l'opérateur +=, ajoute les références des éléments de v au Vector courant
 
@@ -47,7 +47,7 @@ namespace pancar
 
 **Fonctions liées:**
 
-* **template<typename T> Vector<T> operator+(Vector<T> const& a, Vector<T> const& b)**
+* **Vector\<T\> operator+(Vector\<T\> const& a, Vector\<T\> const& b)**
 
         Surcharge de l'opérateur +, concatène les Vector a et b
 
