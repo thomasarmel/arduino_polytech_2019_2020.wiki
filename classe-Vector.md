@@ -21,6 +21,10 @@ namespace pancar
 
         Ajoute un élément (via référence)
 
+* **void addValue(T value)**
+
+        Ajoute un élément (par valeur)
+
 * **T &get(unsigned int index) const**
 
         Retourne la référence de l'élément avec l'index en question
@@ -40,6 +44,10 @@ namespace pancar
 * **bool remove(unsigned int index)**
 
         Retire la référence avec l'index en question du Vector courant (ne supprime pas les données)
+
+* **int searchPtr(T \*ptr) const**
+
+        Retourne l'index du pointeur ptr, -1 si non trouvé
 
 
 ***
@@ -91,6 +99,8 @@ Exemple
     `Serial.println(v1[i]);`
 
   `}`
+
+`  Serial.println("Position de la variable int2 dans le tableau: "+String(v1.searchPtr(&int2)));`
 
 `}`
 
