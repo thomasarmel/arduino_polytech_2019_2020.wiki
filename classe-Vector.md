@@ -93,6 +93,7 @@ Exemple
   `v1+=v2;`
 
   `v1.remove(2);`
+
   `v1.addValue(512);`
 
   `for(unsigned int i=0; i<v1.size(); i++) { // 14 15 17 18`
