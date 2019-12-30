@@ -110,3 +110,39 @@ Exemple
 `void loop() {`
 
 `}`
+
+Comment conserver une référence à la destruction de son environnement d'appel ? (exemple dans le userspace)
+
+`#include <iostream>`
+
+`#include "tvector.h"`
+
+`using namespace std;`
+
+`TVector<int*> v1;`
+
+`void addPointerToVector();`
+
+`int main()`
+
+`{`
+
+    `addPointerToVector();`
+
+    `cout << "Variable v1[0] has value=" << *v1[0] << " at address=" << v1[0] << endl;`
+
+    `return 0;`
+
+`}`
+
+`void addPointerToVector()`
+
+`{`
+
+    `int *int1=new int(14);`
+
+    `v1.addValue(int1);`
+
+    `cout << "Variable int1 has value=" << *int1 << " at address=" << int1 << endl;`
+
+`}`
