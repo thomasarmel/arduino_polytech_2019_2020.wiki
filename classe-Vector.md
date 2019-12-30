@@ -141,7 +141,9 @@ Comment conserver une référence à la destruction de son environnement d'appel
 
     `int *int1=new int(14);`
 
-    `v1.addValue(int1);`
+    `v1.addValue(int1);` /// OU
+
+    `v1.add(*(new int*(int1)));`
 
     `cout << "Variable int1 has value=" << *int1 << " at address=" << int1 << endl;`
 
