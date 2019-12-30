@@ -129,7 +129,7 @@ Comment conserver une référence à la destruction de son environnement d'appel
 
     `addPointerToVector();`
 
-    `cout << "Variable v1[0] has value=" << *v1[0] << " at address=" << v1[0] << endl;`
+    `cout << "La variable v1[0] a une valeur=" << *v1[0] << " a l'adresse=" << v1[0] << endl;`
 
     `return 0;`
 
@@ -145,6 +145,6 @@ Comment conserver une référence à la destruction de son environnement d'appel
 
     `v1.add(*(new int*(int1)));`
 
-    `cout << "Variable int1 has value=" << *int1 << " at address=" << int1 << endl;`
+    `cout << "La variable int1 a une valeur=" << *int1 << " a l'adresse=" << int1 << endl;`
 
 `}`
