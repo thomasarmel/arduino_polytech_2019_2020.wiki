@@ -19,6 +19,7 @@ _namespace pancar_
         Constructeur, initialise x et y
 
 * **~Point()**
+
         Destructeur
 
 * **unsigned short getX() const**
