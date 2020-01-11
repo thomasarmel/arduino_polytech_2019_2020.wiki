@@ -43,3 +43,39 @@ _namespace pancar_
 * **unsigned short getServerPort() const**
 
         Getter du port d'écoute des connexions entrantes
+
+* **void setRXPin(byte RXPin)**
+
+        Setter de RXPin, ne change pas la liaison série (utiliser initSoftwareSerial())
+
+* **void setTXPin(byte TXPin)**
+
+        Setter de TXPin, ne change pas la liaison série (utiliser initSoftwareSerial())
+
+* **void setSSID(String SSID)**
+
+        Setter du SSID wifi, n'envoie rien au module (utiliser flushSettings())
+
+* **void setChannel(byte channel)**
+
+        Setter du canal wifi, n'envoie rien au module (utiliser flushSettings())
+
+* **void setNeedListenAtServer(bool needListen)**
+
+        Setter de: le module doit-il écouter les connexions entrantes ? n'envoie rien au module (utiliser flushSettings())
+
+* **void setServerPort(unsigned short serverPort)**
+
+        Setter du port d'écoute des connexions entrantes, n'envoie rien au module (utiliser flushSettings())
+
+* **void initSoftwareSerial()**
+
+        Initialise la liaison série avec le module wifi avec les pins RX et TX
+
+* **void flushSettings()**
+
+        Envoie les paramètres précédemment définis à la carte (canal, SSID...)
+
+* **bool listenForPoints(Vector<Point> &listPoints, unsigned long delayMaxMillis=0)**
+
+        Attend l'envoi de points, et rempli le tableau listPoints. Renvoie true si les points sont reçus dans le délai delayMaxMillis, false sinon. Si delayMaxMillis=0, alors c'est une boucle infinie (déconseillé).
