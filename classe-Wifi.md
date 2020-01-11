@@ -79,3 +79,58 @@ _namespace pancar_
 * **bool listenForPoints(Vector<Point> &listPoints, unsigned long delayMaxMillis=0)**
 
         Attend l'envoi de points, et rempli le tableau listPoints. Renvoie true si les points sont reçus dans le délai delayMaxMillis, false sinon. Si delayMaxMillis=0, alors c'est une boucle infinie (déconseillé).
+
+
+***
+
+Exemple:
+
+#include <SoftwareSerial.h>
+
+#include <pancarvector.h>
+
+#include <pancarpoint.h>
+
+#include <pancarwifi.h>
+
+pancar::Wifi wifi(10, 11);
+
+void setup() {
+
+  Serial.begin(9600);
+
+  wifi.setSSID("pancarduino");
+
+  wifi.setChannel(11);
+
+  wifi.setNeedListenAtServer(true);
+
+  wifi.setServerPort(8122);
+
+  wifi.initSoftwareSerial();
+
+  wifi.flushSettings();
+
+}
+
+void loop() {
+
+  Serial.println("I'm alive !");
+
+  pancar::Vector<pancar::Point> pointsArray;
+
+  if(!wifi.listenForPoints(pointsArray, 10000)) {
+
+    Serial.println("Too late...");
+
+  }
+
+  for(unsigned short i=0; i<pointsArray.size(); i++) {
+
+    pancar::Point p=pointsArray[i];
+
+    Serial.println("Point: "+String(p.getX())+" "+String(p.getY()));
+
+  }
+
+}
