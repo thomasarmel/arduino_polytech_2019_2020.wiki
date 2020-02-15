@@ -51,7 +51,7 @@ namespace pancar
 
 * **bool getDestructorNeedsToDeletePointersToElements() const**
 
-        Est-ce que le destructeur doit aussi supprimer les données référencées dans le Vector ? Getter
+        Est-ce que le destructeur doit aussi supprimer les données référencées dans le Vector ? Getter Defaut: false
 
 * **void setDestructorNeedsToDeletePointersToElements(bool needs)**
 
