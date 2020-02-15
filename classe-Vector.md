@@ -41,13 +41,21 @@ namespace pancar
 
         Surcharge de l'opérateur +=, ajoute la référence de élément au Vector courant
 
-* **bool remove(unsigned int index)**
+* **bool remove(unsigned int index, bool deletePointerToElement=false, void** pointerToPointerOfElementRemoved=nullptr)**
 
-        Retire la référence avec l'index en question du Vector courant (ne supprime pas les données)
+        Retire la référence avec l'index en question du Vector courant. Ne supprime les données que si deletePointerToElement est à true. pointerToPointerOfElementRemoved: Pointeur sur un pointeur pointant sur l'élément retiré du Vector.
 
 * **int searchPtr(T \*ptr) const**
 
         Retourne l'index du pointeur ptr, -1 si non trouvé
+
+* **bool getDestructorNeedsToDeletePointersToElements() const**
+
+        Est-ce que le destructeur doit aussi supprimer les données référencées dans le Vector ? Getter
+
+* **void setDestructorNeedsToDeletePointersToElements(bool needs)**
+
+        Est-ce que le destructeur doit aussi supprimer les données référencées dans le Vector ? Setter
 
 
 ***
